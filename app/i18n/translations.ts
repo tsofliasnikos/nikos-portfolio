@@ -19,8 +19,10 @@ export const translations = {
       subtitle: 'Scroll to step through my academic background — degrees, certifications, and specialisations.',
       frames: [
         { eyebrow: 'Postgraduate', title: 'MSc Information Systems', body: 'Hellenic Open University · 2020' },
-        { eyebrow: 'Undergraduate', title: 'Cultural Technology & Communication', body: 'University of the Aegean · 2025 · Grade 8.14' },
-        { eyebrow: 'Certifications', title: 'C2 English · AI Education', body: '420+ hours of AI in Education training' },
+        { eyebrow: 'Undergraduate', title: 'Cultural Technology & Communication', body: 'University of the Aegean · 2025' },
+        { eyebrow: 'Undergraduate', title: 'Information Management', body: 'University of the Aegean' },
+        { eyebrow: 'Language', title: 'C2 English', body: 'Certificate of Proficiency in English' },
+        { eyebrow: 'AI Education', title: '420+ Hours Training', body: 'AI in Education · Ministry of Education' },
       ],
     },
     projects: {
@@ -119,7 +121,7 @@ export const translations = {
     hero: {
       badge: 'Διαθέσιμος για freelance',
       greeting: 'Γεια, είμαι ο',
-      roles: ['Εκπαιδευτικός & Δημιουργός', 'Web Developer', 'Ενθουσιαστής ΤΝ', 'Ψηφιακός Designer'],
+      roles: ['Εκπαιδευτικός & Δημιουργός', 'Web Developer', 'AI Practitioner', 'Ψηφιακός Designer'],
       bio: 'Εκπαιδευτικός Πληροφορικής ΠΕ86 στη Δευτεροβάθμια Εκπαίδευση και ψηφιακός δημιουργός από τη Χίο. Συνδυάζω εξειδίκευση στην ΤΝ, web development και εκπαιδευτική τεχνολογία για να δημιουργώ εμπειρίες που εμπνέουν.',
       viewWork: 'Δες τη Δουλειά μου',
       contact: 'Επικοινωνία',
@@ -131,8 +133,10 @@ export const translations = {
       subtitle: 'Scroll για να δείτε το ακαδημαϊκό μου υπόβαθρο — πτυχία, μεταπτυχιακά και πιστοποιήσεις.',
       frames: [
         { eyebrow: 'Μεταπτυχιακό', title: 'ΜΠΣ Πληροφοριακά Συστήματα', body: 'Ελληνικό Ανοιχτό Πανεπιστήμιο · 2020' },
-        { eyebrow: 'Πτυχίο', title: 'Πολιτισμική Τεχνολογία & Επικοινωνία', body: 'Πανεπιστήμιο Αιγαίου · 2025 · Βαθμός 8,14' },
-        { eyebrow: 'Πιστοποιήσεις', title: 'C2 Αγγλικά · ΤΝ Εκπαίδευση', body: '420+ ώρες επιμόρφωσης στην ΤΝ στην Εκπαίδευση' },
+        { eyebrow: 'Πτυχίο', title: 'Πολιτισμική Τεχνολογία & Επικοινωνία', body: 'Πανεπιστήμιο Αιγαίου · 2025' },
+        { eyebrow: 'Πτυχίο', title: 'Διαχείριση Πληροφοριών', body: 'Πανεπιστήμιο Αιγαίου' },
+        { eyebrow: 'Ξένες Γλώσσες', title: 'Αγγλικά C2', body: 'Certificate of Proficiency in English' },
+        { eyebrow: 'Επιμόρφωση ΤΝ', title: '420+ Ώρες Επιμόρφωσης', body: 'ΤΝ στην Εκπαίδευση · Υπ. Παιδείας' },
       ],
     },
     projects: {

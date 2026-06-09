@@ -34,8 +34,14 @@ function FrameLayer({
   )
 }
 
-const FRAME_GLYPHS = ['🎓', '📚', '🌐']
-const FRAME_ACCENTS = ['from-violet-500 to-fuchsia-500', 'from-cyan-500 to-blue-500', 'from-emerald-500 to-teal-500']
+const FRAME_GLYPHS = ['🎓', '📜', '📚', '🌐', '🤖']
+const FRAME_ACCENTS = [
+  'from-violet-500 to-fuchsia-500',
+  'from-cyan-500 to-blue-500',
+  'from-emerald-500 to-teal-500',
+  'from-amber-500 to-orange-500',
+  'from-rose-500 to-pink-500',
+]
 
 export default function ScrollShowcase() {
   const { t } = useLanguage()
@@ -129,7 +135,7 @@ export default function ScrollShowcase() {
               />
 
               {t.showcase.frames.map((frame, i) => {
-                const ranges: [number, number][] = [[0.1, 0.4], [0.35, 0.65], [0.6, 0.9]]
+                const ranges: [number, number][] = [[0.05, 0.25], [0.22, 0.42], [0.39, 0.59], [0.56, 0.76], [0.73, 0.95]]
                 return (
                   <FrameLayer key={i} progress={scrollYProgress} start={ranges[i][0]} end={ranges[i][1]}>
                     <div className="text-center">
