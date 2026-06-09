@@ -12,7 +12,7 @@ interface LanguageContextValue {
 const LanguageContext = createContext<LanguageContextValue | null>(null)
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>('en')
+  const [lang, setLang] = useState<Lang>('el')
   const toggle = () => setLang((l) => (l === 'en' ? 'el' : 'en'))
   return (
     <LanguageContext.Provider value={{ lang, t: translations[lang], toggle }}>
