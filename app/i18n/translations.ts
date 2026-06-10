@@ -22,7 +22,7 @@ export const translations = {
         { eyebrow: 'Undergraduate', title: 'Cultural Technology & Communication', body: 'University of the Aegean · 2025' },
         { eyebrow: 'Undergraduate', title: 'Information Management', body: 'TEI of Kavala · 2005' },
         { eyebrow: 'Language', title: 'C2 English', body: 'Certificate of Proficiency in English' },
-        { eyebrow: 'AI Education', title: '420+ Hours Training', body: 'AI in Education · Ministry of Education' },
+        { eyebrow: '420+ Hours Training', title: 'AI in Education', body: 'Ministry of Education · Greece' },
       ],
     },
     projects: {
@@ -136,7 +136,7 @@ export const translations = {
         { eyebrow: 'Πτυχίο', title: 'Πολιτισμική Τεχνολογία & Επικοινωνία', body: 'Πανεπιστήμιο Αιγαίου · 2025' },
         { eyebrow: 'Πτυχίο', title: 'Διαχείριση Πληροφοριών', body: 'ΤΕΙ Καβάλας · 2005' },
         { eyebrow: 'Ξένες Γλώσσες', title: 'Αγγλικά C2', body: 'Certificate of Proficiency in English' },
-        { eyebrow: 'Επιμόρφωση ΤΝ', title: '420+ Ώρες Επιμόρφωσης', body: 'ΤΝ στην Εκπαίδευση · Υπ. Παιδείας' },
+        { eyebrow: '420+ Ώρες Επιμόρφωσης', title: 'Επιμόρφωση ΤΝ', body: 'ΤΝ στην Εκπαίδευση · Υπ. Παιδείας' },
       ],
     },
     projects: {

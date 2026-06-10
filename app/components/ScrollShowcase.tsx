@@ -66,7 +66,7 @@ export default function ScrollShowcase() {
   const progressBarScale = useTransform(scrollYProgress, [0.1, 0.9], [0, 1])
 
   return (
-    <section ref={ref} aria-label="Showcase" className="relative h-[250vh] z-10">
+    <section ref={ref} aria-label="Showcase" className="relative h-[380vh] z-10">
       <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center">
         <motion.div
           aria-hidden
@@ -118,7 +118,7 @@ export default function ScrollShowcase() {
             </div>
           </motion.div>
 
-          <div className="flex justify-center md:justify-end">
+          <div className="flex justify-center">
             <motion.div
               style={
                 reduced
@@ -135,7 +135,7 @@ export default function ScrollShowcase() {
               />
 
               {t.showcase.frames.map((frame, i) => {
-                const ranges: [number, number][] = [[0.05, 0.25], [0.22, 0.42], [0.39, 0.59], [0.56, 0.76], [0.73, 0.95]]
+                const ranges: [number, number][] = [[0.02, 0.30], [0.27, 0.50], [0.46, 0.65], [0.61, 0.80], [0.76, 0.99]]
                 return (
                   <FrameLayer key={i} progress={scrollYProgress} start={ranges[i][0]} end={ranges[i][1]}>
                     <div className="text-center">
